@@ -1,71 +1,259 @@
 .introductionSection {
-  padding-block: clamp(4rem, 10vw, 7rem);
+  padding-block: clamp(2rem, 5vw, 4rem);
 }
 
-.introductionSection h1 {
-  max-width: 18ch;
+.hero {
+  display: grid;
+  min-height: min(72vh, 42rem);
+  grid-template-columns: minmax(0, 1fr) minmax(17rem, 0.82fr);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: #0c0c0c;
+}
+
+.heroCopy {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(2rem, 5vw, 4.5rem);
+}
+
+.eyebrow,
+.heroNote,
+.sectionEyebrow {
   margin: 0;
-  font-size: clamp(2.5rem, 7vw, 3.75rem);
-  letter-spacing: -0.04em;
-  line-height: 1.15;
+  color: #a0a0a0;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.heroCopy h1 {
+  margin: 1.75rem 0 0;
+  font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
 }
 
 .role {
   margin: 1.25rem 0 0;
-  font-size: clamp(1.125rem, 3vw, 1.375rem);
+  color: #d3d3d3;
+  font-size: 1rem;
   font-weight: 700;
 }
 
 .introduction {
-  max-width: 40rem;
-  margin: 1rem 0 0;
+  max-width: 34rem;
+  margin: 0.75rem 0 0;
   color: var(--color-muted);
-  font-size: 1.025rem;
+  font-size: 0.9375rem;
 }
 
 .pageLinks {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem 1.5rem;
-  margin-top: 2rem;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
 }
 
-.pageLinks a {
-  font-weight: 600;
+.primaryLink,
+.secondaryLink {
+  display: inline-flex;
+  min-height: 2.875rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  border: 1px solid #d5d5d5;
+  border-radius: 999px;
+  padding: 0.6rem 1.15rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.primaryLink {
+  background: #f0f0f0;
+  color: #111111;
+}
+
+.primaryLink:hover {
+  background: #cfcfcf;
+  text-decoration: none;
+}
+
+.secondaryLink {
+  color: #f0f0f0;
+}
+
+.secondaryLink:hover {
+  background: #292929;
+  text-decoration: none;
+}
+
+.heroNote {
+  margin-top: 2.5rem;
+  color: #777777;
+  font-size: 0.625rem;
+}
+
+.heroArtwork {
+  position: relative;
+  min-height: 100%;
+  padding: 1.5rem;
+}
+
+.graphic {
+  width: 100%;
+  height: 100%;
+  min-height: 28rem;
+  border: 1px solid #252525;
+  border-radius: 0.25rem;
+  object-fit: cover;
+}
+
+.artLabel {
+  position: absolute;
+  right: 2.25rem;
+  bottom: 2.25rem;
+  border: 1px solid #555555;
+  border-radius: 999px;
+  background: rgb(12 12 12 / 88%);
+  padding: 0.5rem 0.85rem;
+  color: #f0f0f0;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
 }
 
 .worksSection,
 .postsSection {
+  padding-block: clamp(3.5rem, 7vw, 5.5rem);
+}
+
+.postsSection {
   border-top: 1px solid var(--color-border);
-  padding-block: clamp(3rem, 8vw, 5rem);
 }
 
 .sectionHeader {
   display: flex;
-  align-items: baseline;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 1.5rem;
 }
 
-.sectionHeader h2 {
-  margin: 0;
-  font-size: clamp(1.5rem, 4vw, 2rem);
-  line-height: 1.3;
+.sectionEyebrow {
+  margin-bottom: 0.55rem;
+  font-size: 0.625rem;
 }
 
-.sectionHeader > a {
-  color: var(--color-muted);
+.sectionHeader h2,
+.aboutInner h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3.5vw, 2.15rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+}
+
+.sectionHeader > a,
+.aboutInner > a {
+  color: var(--color-text);
   font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+}
+
+.sectionHeader > a span,
+.aboutInner > a span {
+  display: inline-block;
+  margin-left: 0.35rem;
+  transition: transform 160ms ease;
+}
+
+.sectionHeader > a:hover span,
+.aboutInner > a:hover span {
+  transform: translate(2px, -2px);
 }
 
 .contentList {
   margin-top: 1.5rem;
 }
 
-@media (max-width: 40rem) {
+.aboutSection {
+  border-top: 1px solid var(--color-border);
+  background: #101010;
+  padding-block: clamp(3.5rem, 7vw, 5rem);
+  text-align: center;
+}
+
+.aboutInner {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.aboutInner > p:not(.sectionEyebrow) {
+  margin: 0.75rem 0 1.5rem;
+  color: var(--color-muted);
+}
+
+@media (max-width: 48rem) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCopy {
+    padding: clamp(2rem, 7vw, 3.5rem);
+  }
+
+  .heroCopy h1 {
+    margin-top: 1.25rem;
+  }
+
+  .heroArtwork {
+    min-height: 20rem;
+    padding: 0 clamp(1.25rem, 5vw, 2rem) clamp(1.25rem, 5vw, 2rem);
+  }
+
+  .graphic {
+    max-height: 30rem;
+    min-height: 20rem;
+  }
+
+  .artLabel {
+    right: 2rem;
+    bottom: 2rem;
+  }
+}
+
+@media (max-width: 36rem) {
   .sectionHeader {
     align-items: flex-start;
     flex-direction: column;
     gap: 0.75rem;
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(2.35rem, 11vw, 3.25rem);
+  }
+
+  .heroNote {
+    margin-top: 1.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primaryLink,
+  .secondaryLink,
+  .sectionHeader > a span,
+  .aboutInner > a span {
+    transition: none;
   }
 }
