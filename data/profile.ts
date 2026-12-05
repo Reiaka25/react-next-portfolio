@@ -1,14 +1,14 @@
 export const profile = {
   name: "山田 玲",
-  role: "Webエンジニアを目指す学生",
+  role: "在宅ワークを目指しており、自分のスキルを磨き、場所にとらわれない働き方を実現したいと考えています。",
   introduction:
-    "HTML、CSS、JavaScript、Reactを学びながら、使う人に伝わるWebサイトを制作しています。",
+    "現在はITやプログラミングについて学んでいます。新しい知識や技術を積極的に身につけ、将来に活かせるよう日々努力しています。",
   location: "京都",
-  skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React"],
+  skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React","Python"],
   learningGoals: [
-    "Webサイトの目的に合わせて情報を設計する",
-    "ReactとNext.jsの役割の違いを説明する",
-    "自分で制作したWebサイトを公開し、改善を続ける",
+    "プログラミングやWeb制作の技術を身につける。",
+    "AIを活用して、効率よく仕事ができるようになる。",
+    "在宅ワークで安定した収入を得られるようになる。",
   ],
   links: [
     {
