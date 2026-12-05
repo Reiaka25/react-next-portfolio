@@ -9,7 +9,10 @@
   overflow: hidden;
   border: 1px solid var(--color-border);
   border-radius: 0.5rem;
-  background: #0c0c0c;
+  background:
+    linear-gradient(145deg, rgb(13 38 51 / 96%), rgb(7 59 85 / 72%)),
+    var(--color-surface);
+  box-shadow: 0 1.5rem 4rem rgb(0 10 20 / 18%);
 }
 
 .heroCopy {
@@ -24,7 +27,7 @@
 .heroNote,
 .sectionEyebrow {
   margin: 0;
-  color: #a0a0a0;
+  color: var(--sea-light);
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -40,7 +43,7 @@
 
 .role {
   margin: 1.25rem 0 0;
-  color: #d3d3d3;
+  color: var(--sea-foam);
   font-size: 1rem;
   font-weight: 700;
 }
@@ -67,7 +70,7 @@
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  border: 1px solid #d5d5d5;
+  border: 1px solid var(--sea-light);
   border-radius: 999px;
   padding: 0.6rem 1.15rem;
   font-size: 0.875rem;
@@ -79,27 +82,27 @@
 }
 
 .primaryLink {
-  background: #f0f0f0;
-  color: #111111;
+  background: var(--sea-foam);
+  color: #082332;
 }
 
 .primaryLink:hover {
-  background: #cfcfcf;
+  background: #b9dddd;
   text-decoration: none;
 }
 
 .secondaryLink {
-  color: #f0f0f0;
+  color: var(--sea-foam);
 }
 
 .secondaryLink:hover {
-  background: #292929;
+  background: rgb(133 201 202 / 12%);
   text-decoration: none;
 }
 
 .heroNote {
   margin-top: 2.5rem;
-  color: #777777;
+  color: var(--color-muted);
   font-size: 0.625rem;
 }
 
@@ -107,13 +110,16 @@
   position: relative;
   min-height: 100%;
   padding: 1.5rem;
+  background:
+    radial-gradient(circle at 68% 24%, rgb(213 238 238 / 20%), transparent 5rem),
+    linear-gradient(160deg, #0b6474, #071722 70%);
 }
 
 .graphic {
   width: 100%;
   height: 100%;
   min-height: 28rem;
-  border: 1px solid #252525;
+  border: 1px solid rgb(213 238 238 / 22%);
   border-radius: 0.25rem;
   object-fit: cover;
 }
@@ -122,11 +128,11 @@
   position: absolute;
   right: 2.25rem;
   bottom: 2.25rem;
-  border: 1px solid #555555;
+  border: 1px solid rgb(213 238 238 / 38%);
   border-radius: 999px;
-  background: rgb(12 12 12 / 88%);
+  background: rgb(7 23 34 / 88%);
   padding: 0.5rem 0.85rem;
-  color: #f0f0f0;
+  color: var(--sea-foam);
   font-size: 0.625rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -139,6 +145,7 @@
 
 .postsSection {
   border-top: 1px solid var(--color-border);
+  background: rgb(11 100 116 / 5%);
 }
 
 .sectionHeader {
@@ -188,7 +195,9 @@
 
 .aboutSection {
   border-top: 1px solid var(--color-border);
-  background: #101010;
+  background:
+    linear-gradient(135deg, rgb(11 100 116 / 22%), rgb(7 59 85 / 38%)),
+    var(--color-surface);
   padding-block: clamp(3.5rem, 7vw, 5rem);
   text-align: center;
 }
