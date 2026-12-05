@@ -1,10 +1,15 @@
 :root {
   color-scheme: dark;
-  --color-background: #090909;
-  --color-surface: #121212;
-  --color-text: #f2f2f2;
-  --color-muted: #969696;
-  --color-border: #292929;
+  --color-background: #071722;
+  --color-surface: #0d2633;
+  --color-text: #edf7f7;
+  --color-muted: #9bb7c1;
+  --color-border: #1e3e4b;
+  --sea-deep: #073b55;
+  --sea-blue: #0b6474;
+  --sea-light: #85c9ca;
+  --sea-foam: #d5eeee;
+  --coral: #e2a57d;
   --content-width: 64rem;
 }
 
@@ -19,7 +24,9 @@ html {
 body {
   min-height: 100vh;
   margin: 0;
-  background: var(--color-background);
+  background:
+    radial-gradient(circle at 82% 12%, rgb(53 142 155 / 12%), transparent 22rem),
+    linear-gradient(180deg, #071722 0%, #091c27 100%);
   color: var(--color-text);
   font-family:
     -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
