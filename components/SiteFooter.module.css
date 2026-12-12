@@ -1,5 +1,6 @@
 .footer {
   border-top: 1px solid var(--color-border);
+  background: rgb(5 18 27 / 46%);
 }
 
 .inner {

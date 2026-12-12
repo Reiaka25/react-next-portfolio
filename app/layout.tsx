@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: `%s | ${profile.name}`,
   },
   description:
-    "プロフィール、制作したWeb作品、学びの記録をまとめたポートフォリオサイトです。",
+    "海辺の静けさをモチーフに、プロフィール、制作したWeb作品、学びの記録をまとめたポートフォリオサイトです。",
 };
 
 type RootLayoutProps = {
